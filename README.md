@@ -1,3 +1,3 @@
 # INEVITABLE
 
-# H----------- (one letter every day)
+# HO---------- (one letter every day)
